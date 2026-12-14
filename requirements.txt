@@ -1,0 +1,10 @@
+ctransformers
+sentence-transformers
+pinecone
+langchain
+langchain-community
+langchain-pinecone
+langchain-huggingface
+pypdf
+flask
+python-dotenv
